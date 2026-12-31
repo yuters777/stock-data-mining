@@ -1,0 +1,170 @@
+{
+ "label": "PRELIMINARY PASS",
+ "section5": {
+  "pass_conditions": [
+   {
+    "condition": "N event trades",
+    "value": 1953,
+    "threshold": ">= 200",
+    "result": true
+   },
+   {
+    "condition": "calendar months with entries",
+    "value": 141,
+    "threshold": ">= 60",
+    "result": true
+   },
+   {
+    "condition": "theta (mean drift-adjusted excess)",
+    "value": 0.006671013586362556,
+    "threshold": ">= 0.002",
+    "result": true
+   },
+   {
+    "condition": "bootstrap one-sided p (months)",
+    "value": 9.999000099990002e-05,
+    "threshold": "< 0.0083",
+    "result": true
+   },
+   {
+    "condition": "mean x, era 1 (entries to 2019-12-31)",
+    "value": 0.00500519315176283,
+    "threshold": "> 0",
+    "result": true
+   },
+   {
+    "condition": "mean x, era 2 (entries from 2020-01-01)",
+    "value": 0.008229521505353776,
+    "threshold": "> 0",
+    "result": true
+   },
+   {
+    "condition": "pooled net mean trade return",
+    "value": 0.008486169647623361,
+    "threshold": "> 0",
+    "result": true
+   },
+   {
+    "condition": "mean x of events vs mean x of B1",
+    "value": 0.006671013586362556,
+    "threshold": "> 0.002062488887964311",
+    "result": true
+   },
+   {
+    "condition": "theta without the top ticker",
+    "value": 0.006264810452184658,
+    "threshold": "> 0",
+    "result": true
+   },
+   {
+    "condition": "CODE CHECK of section 7 (architect)",
+    "value": "pending",
+    "threshold": "100%",
+    "result": "pending"
+   }
+  ],
+  "kill_conditions": [
+   {
+    "condition": "theta",
+    "value": 0.006671013586362556,
+    "threshold": "<= 0",
+    "result": false
+   },
+   {
+    "condition": "bootstrap one-sided p (months)",
+    "value": 9.999000099990002e-05,
+    "threshold": ">= 0.2",
+    "result": false
+   }
+  ]
+ },
+ "stats": {
+  "n": 1953,
+  "months": 141,
+  "theta": 0.006671013586362556,
+  "p_month": 9.999000099990002e-05,
+  "p_quarter": 0.00019998000199980003,
+  "n_months_sample": 144,
+  "n_era1": 944,
+  "n_era2": 1009,
+  "x_era1": 0.00500519315176283,
+  "x_era2": 0.008229521505353776,
+  "net_mean": 0.008486169647623361,
+  "pf_era1": 1.5617560248401476,
+  "pf_era2": 1.892003704362979,
+  "b1_n": 47330,
+  "b1_mean_x": 0.002062488887964311,
+  "top_ticker": "NVDA",
+  "theta_ex_top": 0.006264810452184658,
+  "n_forced": 3
+ },
+ "secondary": {
+  "no_liquidity": {
+   "n": 2070,
+   "theta": 0.005998792543873997
+  },
+  "close_fill": {
+   "n": 1953,
+   "mean_r": 0.008299587122857914,
+   "net_mean": 0.006299587122857912
+  },
+  "return_per_day_held": {
+   "events": 0.0026218780337739635,
+   "b1": 0.0016200112807824515
+  },
+  "holding_days": {
+   "mean": 3.9994879672299026,
+   "median": 3.0,
+   "max": 42,
+   "distribution": {
+    "1": 325,
+    "2": 458,
+    "3": 305,
+    "4": 232,
+    "5": 174,
+    "6": 134,
+    "7": 93,
+    "8": 73,
+    "9": 49,
+    "10": 32,
+    "11": 23,
+    "12": 18,
+    "13": 16,
+    "14": 2,
+    "15": 6,
+    "16": 3,
+    "17": 2,
+    "18": 3,
+    "20": 3,
+    "24": 1,
+    "42": 1
+   }
+  },
+  "worst_trade": {
+   "ticker": "MARA",
+   "D": "2025-10-30",
+   "entry": "2025-10-31",
+   "E": "2025-11-24",
+   "h": 17,
+   "r": -0.4043715807126397,
+   "x": -0.2299966895162056,
+   "mae": -0.46939888289816944,
+   "forced": false,
+   "touches_unverified": false
+  },
+  "worst_adverse_excursion": {
+   "ticker": "MARA",
+   "D": "2025-10-30",
+   "entry": "2025-10-31",
+   "E": "2025-11-24",
+   "h": 17,
+   "r": -0.4043715807126397,
+   "x": -0.2299966895162056,
+   "mae": -0.46939888289816944,
+   "forced": false,
+   "touches_unverified": false
+  },
+  "b1_mean_x": 0.002062488887964311,
+  "n_touches_unverified": 1
+ }
+}
