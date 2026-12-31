@@ -55,3 +55,5 @@ Downloaders (reproducible):
 ## Lessons (candidate, operator promotion pending per #68)
 A cooldown defined on a state variable the event does not perturb is not a cooldown
 (touch-hold weeks never reset the streak → re-arm was vacuous; 13/39 events were phantoms).
+
+Live observation result (recorded 2026-12-31): QQQ close 2026-08-28 = 716.43, 4-week return +4.13% vs entry 687.99 (win). One observation; ARCHIVE stands. Details: Validation_Log_entry_389, section 5.
